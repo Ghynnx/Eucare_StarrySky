@@ -1,0 +1,132 @@
+body {
+    background: url(star3.avif) no-repeat center center fixed;
+    background-size: cover;
+}
+
+.p1 {
+    position: relative;
+    left: 10vw;
+    top: 20vh;
+    height: 800px;
+    width: 800px;
+    animation: yn 5s linear infinite alternate;
+}
+@keyframes yn {
+    0% {
+        transform: translate(-5px, -5px);
+    }
+    100% {
+        transform: translate(80vw, 80vh);
+    }
+}
+
+.blackhole {
+    position: absolute;
+    top: 50%;
+    left: 70%;
+    width: 250px;
+    height: 250px;
+    scale: 400%;
+    animation: skew 10s linear infinite;
+}
+@keyframes skew {
+    0% {
+        transform: skewX(0deg);
+    }
+    50% {
+        transform: skewX(50deg);
+    }
+    100% {
+        transform: skewX(0deg);
+    }
+}
+
+
+.sun {
+    position: absolute;
+    top: 30%;
+    right: 80%;
+    width: 50px;
+    height: 50px;
+    scale: 150%;
+    animation: twinkle  2s linear infinite;
+}
+@keyframes twinkle {
+    0%, 100% {
+        transform: translate(100%, 0%) scale(1);
+        opacity: 100%;
+    }
+    50% {
+        transform: translate(-100%, 0%) scale(1);
+        opacity: 80%;
+    }
+}
+
+
+.asteroid {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    width: 500px;
+    height: 500px;
+    animation: run 8s linear infinite;
+}
+@keyframes run {
+    from {
+        transform: translate(100%, 0%) scale(1);
+        opacity: 100%;
+    }
+    to {
+        transform: translate(-100%, 0%) scale(1);
+        opacity: 100%;
+    }
+}
+
+
+.Galaxy {
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    width: 100px;
+    height: 100px;
+    scale: 200%;
+    animation: fadeexpandandbackrotate 5s linear infinite;
+}
+@keyframes fadeexpandandbackrotate {
+    0% {
+        transform: scale(1) rotate(0deg);
+        opacity: 100%;
+    }
+    50% {
+        transform: scale(1.5) rotate(180deg);
+        opacity: 50%;
+    }
+    100% {
+        transform: scale(1) rotate(360deg);
+        opacity: 100%;
+    }
+}
+
+.islands {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    width: 100px;
+    height: 100px;
+    scale: 150%;
+    animation: shrink 6s linear infinite;
+}
+@keyframes shrink {
+    0% {
+        transform: scale(1);
+        opacity: 100%;
+    }
+    50% {
+        transform: scale(0.5);
+        opacity: 50%;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 100%;
+    }
+}
